@@ -32,7 +32,8 @@ def grade_dashboard(request):
         df["assignment__title"] + " (#" + df["assignment_id"].astype(str) + ")"
     )
 
-
+    print(df.head())
+    
     average_fig = px.histogram(
         df,
         x="assignment_label",

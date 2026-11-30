@@ -36,6 +36,6 @@ urlpatterns = [
     path("api-auth/", include("rest_framework.urls")),
     path("search/", search, name="search"),
     path("api-client/", api_client, name="api-client"),
-    path("", include("insights.urls")),
+    path("insights/", include("insights.urls")),
     path("", include("core.urls"))
 ]
